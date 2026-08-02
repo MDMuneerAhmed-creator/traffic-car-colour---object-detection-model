@@ -1,20 +1,110 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🚗 Traffic Car Colour & Object Detection System
 
-# Run and deploy your AI Studio app
+A web-based Traffic Car Colour & Object Detection application built using React, TypeScript, Vite, and Express. The application analyzes traffic images to detect vehicle colours, count the total number of cars, identify pedestrians, and visualize detections using coloured bounding boxes.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/406e4d7f-9666-4ae9-b052-8310e8925cda
+- Traffic image upload and analysis
+- Vehicle colour detection
+- Blue cars highlighted with red bounding boxes
+- Other coloured cars highlighted with blue bounding boxes
+- Pedestrian detection and counting
+- Total vehicle count
+- Detection summary dashboard
+- Responsive and minimal user interface
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React
+- TypeScript
+- Vite
+- Express.js
+- HTML5 Canvas
+- CSS
 
+## Project Structure
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```text
+src/
+├── components/
+│   ├── Header.tsx
+│   ├── ImagePreviewCanvas.tsx
+│   ├── DetectionSummary.tsx
+│   ├── DatasetInspector.tsx
+│   ├── TrainingStudio.tsx
+│   └── ReproducibilityCode.tsx
+├── assets/
+│   └── images/
+├── data/
+│   └── sampleDataset.ts
+├── ml/
+│   └── customModel.ts
+├── App.tsx
+└── main.tsx
+
+server.ts
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/MDMuneerAhmed-creator/traffic-car-colour---object-detection-model.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd traffic-car-colour---object-detection-model
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Usage
+
+1. Open the application.
+2. Upload a traffic image.
+3. Click **Detect** to analyze the image.
+4. View the detected vehicles with coloured bounding boxes.
+5. Check the total number of cars, blue cars, other coloured cars, and pedestrians in the detection summary.
+
+## Deployment
+
+The application is deployed on Render.
+
+## Future Improvements
+
+- Real-time video stream detection
+- Live traffic camera integration
+- Enhanced vehicle colour classification
+- Improved detection accuracy with larger datasets
+- Traffic analytics dashboard
+
+## Author
+
+**Mohammad Muneer Ahmed**
+
+GitHub: https://github.com/MDMuneerAhmed-creator
